@@ -1,0 +1,61 @@
+/* Emberlight — page chrome in the same parchment-and-wood art as the game. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #141b2e;
+  height: 100%;
+}
+
+#stage {
+  position: relative;
+  width: 1280px;
+  max-width: 100vw;
+  margin: 0 auto;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: auto;
+  cursor: crosshair;
+}
+
+#help {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 640px;
+  max-width: 92vw;
+  background: rgba(20, 16, 10, 0.94);
+  border: 3px solid #c9a86a;
+  color: #f3e6c8;
+  font-family: Georgia, serif;
+  padding: 24px 32px;
+  box-sizing: border-box;
+}
+
+#help h2 {
+  margin: 0 0 12px;
+  color: #ffd23e;
+  font-size: 24px;
+  text-align: center;
+}
+
+#help p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 8px 0;
+}
+
+#help ul {
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 8px 0;
+  padding-left: 22px;
+}
+
+#help b {
+  color: #ffd23e;
+}
