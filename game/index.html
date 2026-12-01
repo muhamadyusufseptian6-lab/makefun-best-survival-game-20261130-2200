@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberlight — 7 nights, 40 logs, 1 fire, 9 wolves</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help" style="display:none">
+    <h2>HOW TO SURVIVE CINDER MOOR</h2>
+    <p><b>Wren Ashford</b> is stranded. The rescue cart returns at <b>dawn of day 8</b> — survive 7 nights.</p>
+    <ul>
+      <li><b>WASD / arrows</b> — walk the moor</li>
+      <li><b>E</b> — gather (chop pine, mine boulder, pick berries) · build the campfire at the hearth · feed the fire</li>
+      <li><b>SPACE</b> — swing the torch, drive a wolf off</li>
+      <li><b>F</b> — feed the fire (1 wood = +30 fuel)</li>
+      <li><b>1</b> — craft a torch (1 wood + 1 resin) · <b>5</b> — cook a meal at a lit fire (2 berries)</li>
+      <li><b>Q</b> — eat a berry (+12 hunger) · <b>2</b> — eat a cooked meal (+35 hunger, +8 HP)</li>
+      <li><b>3</b> — set a spike fence (3 wood + 2 stone) · <b>4</b> — raise a shelter (6 wood + 4 stone)</li>
+      <li><b>S</b> — sleep in the shelter at night (skip the night: +20 HP, −15 hunger)</li>
+      <li><b>T</b> — rest an hour (−4 hunger) · <b>P</b> — pause · <b>H</b> — this help</li>
+    </ul>
+    <p>Wolves fear firelight. Rain doubles how fast the fire burns. Berries grow back at dawn.</p>
+    <p>Click anywhere to walk there and gather.</p>
+  </div>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
